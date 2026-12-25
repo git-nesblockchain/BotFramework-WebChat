@@ -60,7 +60,7 @@
   "peerDependencies": {
     "core-js-pure": "^3.49.0",
     "iter-fest": "^0.3.1",
-    "uuid": "^14.0.1"
+    "uuid": "^14.0.2"
   },
   "dependencies": {
     "valibot": "1.4.2"
